@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="ar" dir="rtl"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>دورك - إدارة المواعيد والدور</title>
+<meta name="description" content="نموذج تجريبي لإدارة مواعيد ودور العيادات والمراكز الطبية. بيانات وهمية.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Aref+Ruqaa:wght@700&family=Cairo:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+:root{--g:#0f766e;--g2:#14b8a6;--d:#083d38;--bg:#f1f5f4;--c:#fff;--t:#10201e;--m:#5b6b69}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font-family:Cairo,system-ui,"Segoe UI",Tahoma,sans-serif;background:var(--bg);color:var(--t);line-height:1.6}
+.demo{background:#fef3c7;color:#92400e;font-size:12px;text-align:center;padding:6px 10px}
+.hero{background:radial-gradient(circle at 15% 0,#1fa396 0,transparent 45%),linear-gradient(160deg,var(--g),var(--d));color:#fff;padding:34px 18px 54px;text-align:center}
+.logo{display:inline-flex;align-items:center;gap:8px;font-weight:800;font-size:18px;background:#ffffff1f;border-radius:99px;padding:5px 14px 5px 12px}
+.logo i{width:22px;height:22px;border-radius:50%;background:#fff;color:var(--g);display:grid;place-items:center;font-style:normal;font-size:13px}
+.hero h1{margin:18px 0 8px;font-size:clamp(26px,8vw,40px);line-height:1.25;font-weight:800}
+.hero p{margin:0 auto;max-width:440px;font-size:15px;opacity:.9}
+.cta{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.cta a{text-decoration:none;font-weight:600;font-size:14px;padding:11px 20px;border-radius:12px}
+.cta .p{background:#fff;color:var(--g)}.cta .s{background:#ffffff22;color:#fff;border:1px solid #ffffff55}
+.chips{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin-top:22px}
+.chips span{font-size:12px;background:#ffffff1a;border-radius:99px;padding:4px 12px}
+main{padding:0 12px 12px;max-width:560px;margin:auto}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;margin-top:-30px}
+.st{background:var(--c);border-radius:12px;padding:10px 4px;text-align:center;box-shadow:0 2px 8px #0002}
+.st b{display:block;font-size:22px;color:var(--g)}.st span{font-size:12px;color:var(--m)}
+.how{margin:24px 0 4px}.how h2,h3{margin:20px 4px 8px;font-size:16px}
+.steps{display:grid;gap:8px}
+.step{background:var(--c);border-radius:12px;padding:12px;display:flex;gap:12px;align-items:center;box-shadow:0 1px 3px #0001}
+.step b{width:34px;height:34px;border-radius:10px;background:var(--g);color:#fff;display:grid;place-items:center;flex:none}
+.step span{font-size:13px;color:var(--m)}.step strong{display:block;font-size:14px;color:var(--t)}
+.hint{margin:8px 4px 0;font-size:12px;color:var(--m)}
+.now{background:var(--c);border-radius:14px;margin:12px 0;padding:14px;border:2px solid var(--g)}
+.now small{color:var(--m)}.now h2{margin:4px 0 8px;font-size:18px}
+.card{background:var(--c);border-radius:12px;padding:12px;margin-bottom:8px;display:flex;gap:10px;align-items:center;box-shadow:0 1px 3px #0001}
+.num{width:38px;height:38px;border-radius:50%;background:#e6f2f0;color:var(--g);display:grid;place-items:center;font-weight:700;flex:none}
+.info{flex:1;min-width:0}.info b{display:block}.info span{font-size:12px;color:var(--m)}
+.tag{font-size:11px;padding:3px 8px;border-radius:99px;display:inline-block;margin-top:4px}
+.waiting{background:#fef3c7;color:#92400e}.in{background:#d1fae5;color:#065f46}.done{background:#e5e7eb;color:#4b5563}
+button{font:inherit;border:0;border-radius:10px;padding:9px 12px;background:var(--g);color:#fff;font-size:13px;cursor:pointer}
+button.alt{background:#e6f2f0;color:var(--g)}
+form{background:var(--c);border-radius:12px;padding:12px;display:grid;gap:8px}
+input,select{font:inherit;padding:10px;border:1px solid #cbd5d3;border-radius:10px;width:100%}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+footer{background:var(--d);color:#cfe9e5;margin-top:30px;padding:28px 18px 22px;text-align:center}
+footer .fl{font-weight:800;color:#fff;font-size:20px}
+footer p{margin:8px auto;max-width:420px;font-size:13px}
+footer nav{display:flex;gap:16px;justify-content:center;margin:14px 0;font-size:13px}
+footer nav a{color:#fff;text-decoration:none;border-bottom:1px solid #ffffff55}
+.warn{background:#ffffff14;border-radius:10px;padding:8px 12px;font-size:12px}
+.cr{margin-top:18px;padding-top:14px;border-top:1px solid #ffffff22;font-size:13px}
+.cr b{display:block;font-family:"Aref Ruqaa",serif;font-size:24px;color:#5eead4;font-weight:700;line-height:1.5}
+</style></head><body>
+<div class="demo">نموذج تجريبي ببيانات وهمية - مفيش بيانات مرضى حقيقية</div>
+<section class="hero">
+<div class="logo"><i>د</i>دورك</div>
+<h1>نظّم دور العيادة<br>من أول مريض لآخر مريض</h1>
+<p>حجز المواعيد، تسجيل الوصول، ومعرفة مين مستني ومين جوه الكشف. من الموبايل، في ثواني.</p>
+<div class="cta"><a class="p" href="#app">جرّب الشاشة</a><a class="s" href="#how">إزاي بتشتغل؟</a></div>
+<div class="chips"><span>حجز مواعيد</span><span>تسجيل وصول</span><span>دور مباشر</span></div>
+</section>
+<main id="app">
+<div class="stats"><div class="st"><b id="s1">0</b><span>مستنيين</span></div><div class="st"><b id="s2">0</b><span>جوه الكشف</span></div><div class="st"><b id="s3">0</b><span>خلصوا</span></div></div>
+<div class="now" id="now"></div>
+<p class="hint">اضغط «خلّص وادخّل اللي بعده» لتحريك الدور، و«وصل» لما المريض يوصل للعيادة.</p>
+<h3>الدور النهارده</h3><div id="q"></div>
+<h3>حجز موعد جديد</h3>
+<form id="f"><input id="n" placeholder="اسم المريض" required>
+<div class="row"><input id="t" type="time" required value="19:00"><select id="k"><option>كشف</option><option>إعادة</option><option>استشارة</option></select></div>
+<button type="submit">احجز</button></form>
+<h3>مواعيد محجوزة</h3><div id="b"></div>
+<div class="how" id="how"><h2>إزاي بتشتغل؟</h2><div class="steps">
+<div class="step"><b>١</b><div><strong>المريض يحجز</strong><span>الاستقبال يسجل الاسم والميعاد ونوع الزيارة.</span></div></div>
+<div class="step"><b>٢</b><div><strong>يوصل العيادة</strong><span>بضغطة «وصل» يدخل في الدور.</span></div></div>
+<div class="step"><b>٣</b><div><strong>الدكتور يستدعي التالي</strong><span>الكل يشوف مين جوه ومين مستني.</span></div></div>
+</div></div>
+</main>
+<footer>
+<div class="fl">دورك</div>
+<p>نموذج تجريبي لإدارة مواعيد ودور العيادات والمراكز الطبية.</p>
+<nav><a href="#app">الدور</a><a href="#how">إزاي بتشتغل</a></nav>
+<div class="warn">كل الأسماء والبيانات وهمية للعرض فقط، والصفحة لا تحفظ أي بيانات.</div>
+<div class="cr">تصميم وتطوير<b>أبو إلياس | Abu Elias</b></div>
+</footer>
+<script>
+let P=[{n:"أحمد سمير",t:"16:00",k:"كشف",s:"done"},{n:"منى خالد",t:"16:20",k:"إعادة",s:"in"},{n:"يوسف علي",t:"16:40",k:"كشف",s:"waiting"},{n:"سلمى حسن",t:"17:00",k:"استشارة",s:"waiting"},{n:"عمر محمود",t:"17:20",k:"كشف",s:"waiting"}];
+let B=[{n:"هدى إبراهيم",t:"18:00",k:"إعادة"},{n:"كريم فاروق",t:"18:30",k:"كشف"}];
+const L={waiting:"مستني",in:"جوه الكشف",done:"خلص"};
+function r(){const w=P.filter(x=>x.s=="waiting"),i=P.find(x=>x.s=="in");
+s1.textContent=w.length;s2.textContent=i?1:0;s3.textContent=P.filter(x=>x.s=="done").length;
+now.innerHTML=i?`<small>جوه الكشف دلوقتي</small><h2>${i.n}</h2><button onclick="nx()">خلّص وادخّل اللي بعده</button>`:`<small>الدكتور فاضي</small><h2>${w[0]?"التالي: "+w[0].n:"مفيش مستنيين"}</h2>${w[0]?'<button onclick="nx()">ادخّل التالي</button>':""}`;
+q.innerHTML=P.map((x,j)=>`<div class="card"><div class="num">${j+1}</div><div class="info"><b>${x.n}</b><span>${x.t} - ${x.k}</span><br><span class="tag ${x.s}">${L[x.s]}</span></div></div>`).join("");
+b.innerHTML=B.map((x,j)=>`<div class="card"><div class="num">م</div><div class="info"><b>${x.n}</b><span>${x.t} - ${x.k}</span></div><button class="alt" onclick="ar(${j})">وصل</button></div>`).join("")||"<div class='card'>مفيش مواعيد</div>"}
+let lk=false;function lock(){if(lk)return true;lk=true;setTimeout(()=>lk=false,500);return false}
+function nx(){if(lock())return;const i=P.find(x=>x.s=="in");if(i)i.s="done";const w=P.find(x=>x.s=="waiting");if(w)w.s="in";r()}
+function ar(j){if(lock()||!B[j])return;P.push({...B[j],s:"waiting"});B.splice(j,1);r()}
+f.onsubmit=e=>{e.preventDefault();const nm=n.value.trim();if(!nm){n.value="";n.placeholder="اكتب اسم المريض";n.focus();return}if(lock()||B.some(x=>x.n==nm&&x.t==t.value)||P.some(x=>x.n==nm&&x.t==t.value))return;B.push({n:nm,t:t.value,k:k.value});B.sort((a,c)=>a.t.localeCompare(c.t));f.reset();r()};
+if(window.d)d.textContent="الدور والمواعيد - "+new Date().toLocaleDateString("ar-EG",{weekday:"long",day:"numeric",month:"long"});
+r();
+</script></body></html>
